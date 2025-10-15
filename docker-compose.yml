@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports:
+      - '4000:4000'
+    environment:
+      - TELEGRAM_BOT_TOKEN=8498960758:AAE39WNRmOvBEMJD49LeQh8WRI2xtIH9bS4
+      - TELEGRAM_CHAT_ID=1111128814
+    volumes:
+      - ./backend/data:/app/data
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - '8080:80'

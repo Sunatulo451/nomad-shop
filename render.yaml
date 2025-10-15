@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: nomad-shop
+    env: node
+    buildCommand: cd backend && npm install && cd ../frontend && npm install && npm run build
+    startCommand: cd backend && npm start
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        value: 8498960758:AAE39WNRmOvBEMJD49LeQh8WRI2xtIH9bS4
+      - key: TELEGRAM_CHAT_ID
+        value: 1111128814

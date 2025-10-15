@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+.product-card {
+  perspective: 1200px;
+}
+.product-inner {
+  transform-style: preserve-3d;
+  transition: transform 400ms cubic-bezier(.2,.9,.2,1), box-shadow 300ms;
+}
+.product-card:hover .product-inner {
+  transform: rotateX(8deg) rotateY(-6deg) translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+}
+.product-image { transform: translateZ(60px); }

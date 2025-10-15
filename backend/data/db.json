@@ -1,0 +1,26 @@
+{
+  "products": [
+    {
+      "id": "p-001",
+      "title": "Nomad Jacket — Midnight",
+      "price": 149,
+      "images": [
+        "/images/jacket-1.jpg",
+        "/images/jacket-2.jpg"
+      ],
+      "model": null,
+      "description": "Лёгкая куртка с утеплением и водоотталкивающей пропиткой."
+    },
+    {
+      "id": "p-002",
+      "title": "Nomad Shirt — Sand",
+      "price": 69,
+      "images": [
+        "/images/shirt-1.jpg"
+      ],
+      "model": null,
+      "description": "Хлопковая рубашка с классическим кроем."
+    }
+  ],
+  "messages": []
+}
